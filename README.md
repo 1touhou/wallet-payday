@@ -1,0 +1,7 @@
+# Your Wallet the Day After Payday: One Honest Line
+
+[![make.fun · u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22](https://make.fun/badge/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22.svg)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
+[![rank](https://make.fun/badge/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/1touhou/wallet-payday/rank.svg)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
+[![reward](https://make.fun/badge/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/1touhou/wallet-payday/reward.svg)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
+
+A single honest line in the wallet's own voice, the day after payday: it held $2,847 yesterday and is down to $13.62 and lint today, emptied by rent, a debt to Dave, emergency sushi, and a gym membership its owner avoids like it owes him money. `main.ts` validates the line (single line, at most 200 characters, plain ASCII, first-person wallet voice, at least three exact dollar amounts, no generic broke phrases) and writes it to `/output/entry.txt`, then reads it back byte-for-byte.
